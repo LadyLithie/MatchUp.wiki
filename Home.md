@@ -1,4 +1,4 @@
-![logo]()
+![logo](https://github.com/LadyLithie/MatchUp/blob/master/image/MatchUp%201v3l.png)
 
 Welcome to the MatchUp wiki!
 
