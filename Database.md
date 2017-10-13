@@ -34,4 +34,3 @@ This is a projection of the database architecture for the v1, it may be subject 
 
 ## MCD
 ![mcd for v1.0.0](https://github.com/LadyLithie/MatchUp/blob/master/documentation/SQL/MCD_v1.jpg)
-[ MatchUp/documentation/SQL/MCD_v1.jpg ](mcd)
